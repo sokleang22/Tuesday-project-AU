@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Tuesdayproject\\x64\\Debug\\Tuesdayproject.obj",
+            "outputs": [
+                "Tuesdayproject\\x64\\Debug\\Tuesdayproject.cpp.obj.dt.module.json",
+                "Tuesdayproject\\x64\\Debug\\Tuesdayproject.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
